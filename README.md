@@ -50,7 +50,7 @@ corresponding test READMEs:
 
 ```bash
 # Ensure that test suite passes
-bazel run //tests/cocotb:core_mini_axi_sim_cocotb
+bazel test //tests/cocotb:core_mini_axi_sim_cocotb_verilator
 
 # Build a binary
 bazel build //examples:coralnpu_v2_hello_world_add_floats
